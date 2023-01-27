@@ -1,5 +1,3 @@
-# abrIoT DHT11 RS-485 modbus capable Temperature & Humidity Sensor
-
 ## Installing the firmware
 1. Connect the Sensor to your computer
 2. Open Arduino IDE
