@@ -11,8 +11,8 @@
 
 ## Modbus registers
 The Sensor has 2 default registers:
-* Register 1 - Temperature
-* Register 2 - Humidity
+* Register 1 - Temperature (unsigned integer)
+* Register 2 - Humidity (unsigned integer)
 
 ## Conversion of the values
 Please note that the modbus values are stored as integers. To achieve this, Float values are multiplied by 100 and converted to integer.
