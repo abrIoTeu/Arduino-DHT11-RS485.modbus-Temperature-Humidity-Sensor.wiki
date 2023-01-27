@@ -14,10 +14,11 @@ The Sensor has 2 default registers:
 * Register 1 - Temperature
 * Register 2 - Humidity
 
+## Conversion of the values
 Please note that the modbus values are stored as integers. To achieve this, Float values are multiplied by 100 and converted to integer.
 Therefore, you will want to divide the readings by 100 to get the proper results.
 
-JavaScript (Node-RED) example:
+JavaScript (Node-RED) example for the conversion:
 `let temperature = msg.payload / 100;
 msg.payload = temperature;
 return msg;`
